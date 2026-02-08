@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | HeisenDev</title>
+
+  <!-- MAIN CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- ICONS -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+  <h1 class="logo">Heisen<span>Dev</span></h1>
+
+  <nav class="nav-right" id="navMenu">
+    <a class="active" href="index.html">Home</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="education.html">Education</a>
+    <a href="certificates.html">Certificates</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="menu-toggle" id="menuToggle">
+    <i class="bx bx-menu"></i>
+  </div>
+</header>
+
+
+<!-- ================= PAGE HEADER ================= -->
+<section class="page-header reveal">
+  <h1>Contact Me</h1>
+  <p>
+    Let’s talk.  
+    Opportunities, collaboration, or just a hello.
+  </p>
+</section>
+
+<!-- ================= CONTACT SECTION ================= -->
+<section class="section contact">
+
+  <div class="contact-grid">
+
+    <!-- LEFT INFO -->
+    <div class="contact-info reveal">
+      <h2>Get in Touch</h2>
+      <p>
+        I’m open to internships, freelance work,
+        collaborations, and meaningful conversations.
+      </p>
+
+      <div class="contact-item">
+        <i class="bx bxl-gmail"></i>
+        <a href="mailto:arthirajan957@gmail.com" target="_blank">
+          Gmail
+        </a>
+      </div>
+
+      <div class="contact-item">
+        <i class="bx bxl-github"></i>
+        <a href="https://github.com/arthi1306" target="_blank">
+          GitHub
+        </a>
+      </div>
+
+      <div class="contact-item">
+        <i class="bx bxl-linkedin-square"></i>
+        <a href="https://www.linkedin.com/in/arthi-rajan-442950331" target="_blank">
+          LinkedIn
+        </a>
+      </div>
+    </div>
+
+    <!-- RIGHT FORM -->
+    
+  <form>
+  <div class="contact-form reveal">
+
+  <input type="text" id="name" placeholder="Your Name">
+<input type="email" id="email" placeholder="Your Email">
+<textarea id="message" placeholder="Your Message"></textarea>
+
+<button onclick="sendMail()" class="btn primary">
+  Send Message
+</button>
+
+
+</div>
+
+
+  </form>
+
+
+
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <p>© 2026 Arthi — Let’s build something real 🧪</p>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
